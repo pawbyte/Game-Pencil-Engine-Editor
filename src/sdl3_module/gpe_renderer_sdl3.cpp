@@ -340,7 +340,13 @@ namespace gpe
                 //error_log->report("Saving screenshot....");
                 try
                 {
+                    //SDL3 only reads inside the current viewport, which popups change
+                    SDL_Rect previousViewport;
+                    bool viewportWasSet = SDL_RenderViewportSet( sdlRenderer );
+                    SDL_GetRenderViewport( sdlRenderer, &previousViewport );
+                    SDL_SetRenderViewport( sdlRenderer, NULL );
                     SDL_Surface * saveSurface = SDL_RenderReadPixels( sdlRenderer, NULL );
+                    SDL_SetRenderViewport( sdlRenderer, viewportWasSet ? &previousViewport : NULL );
                     if (saveSurface == NULL)
                     {
                         std::string sdlError = SDL_GetError();
