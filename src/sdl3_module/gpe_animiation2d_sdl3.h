@@ -1,3 +1,5 @@
+// SDL3 port by x3ek (https://github.com/x3ek), 2026-12-23
+
 #ifndef GPE_ANIMIATION2D_sdl3_h
 #define GPE_ANIMIATION2D_sdl3_h
 

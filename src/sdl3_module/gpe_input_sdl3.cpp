@@ -8,6 +8,8 @@ Copyright (c) 2014-2024 Nathan Hurde, Chase Lee.
 Copyright (c) 2014-2024 PawByte LLC.
 Copyright (c) 2014-2024 Game Pencil Engine contributors ( Contributors Page )
 
+SDL3 port by x3ek (https://github.com/x3ek), 2026-12-23
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the “Software”), to deal
 in the Software without restriction, including without limitation the rights

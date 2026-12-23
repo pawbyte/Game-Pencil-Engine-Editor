@@ -1,3 +1,5 @@
+// SDL3 port by x3ek (https://github.com/x3ek), 2026-12-23
+
 #include "gpe_animiation2d_sdl3.h"
 
 namespace gpe
