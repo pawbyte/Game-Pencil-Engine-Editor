@@ -150,8 +150,6 @@ namespace gpe
         }
         renderTexture = SDL_CreateTexture(sdlRenderer, SDL_PIXELFORMAT_ARGB8888, SDL_TEXTUREACCESS_TARGET, newW, newH );
         SDL_SetRenderTarget(sdlRenderer, NULL );
-        SDL_RenderClear( sdlRenderer );
-        SDL_RenderPresent(sdlRenderer);
     }
 
     void renderer_system_sdl2::set_viewpoint( shape_rect * newViewPoint)
@@ -547,14 +545,8 @@ namespace gpe
     {
         vsync_is_on = vs_on;
 
-        if( vsync_is_on )
-        {
-            SDL_SetHint(SDL_HINT_RENDER_VSYNC, "1");
-        }
-        else
-        {
-            SDL_SetHint(SDL_HINT_RENDER_VSYNC, "0");
-        }
+        //The vsync hint is only read when a renderer is created, so set it directly
+        SDL_RenderSetVSync( sdlRenderer, vsync_is_on ? 1 : 0 );
     }
 
     void renderer_system_sdl2::update_renderer( bool windowIsMinimized )

@@ -876,8 +876,9 @@ void gpe_editor_settings_resource::load_resource(std::string file_path)
                             else if( key_string=="VSync")
                             {
                                 vsyncEditor->set_clicked( stg_ex::string_to_bool(valstring ) );
-                                gpe::time_keeper->set_fps( vsyncEditor->is_clicked() );
-
+                                gpe::time_keeper->set_vysnc( vsyncEditor->is_clicked() );
+                                gpe::window_controller_main->set_vysnc( vsyncEditor->is_clicked() );
+                                gpe::renderer_main->set_vysnc( vsyncEditor->is_clicked() );
                             }
                             else if( key_string=="_buttonBarSize")
                             {
