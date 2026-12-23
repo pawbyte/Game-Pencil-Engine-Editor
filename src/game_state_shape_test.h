@@ -36,8 +36,13 @@ SOFTWARE.
 
 #include "gpe/gpe.h"
 #include "gpe/internal_libs/semath.h"
+#ifdef GPE_USE_SDL3
+#include "sdl3_module/gpe_artist_sdl3.h"
+#include "sdl3_module/gpe_renderer_sdl3.h"
+#else
 #include "sdl2_module/gpe_artist_sdl2.h"
 #include "sdl2_module/gpe_renderer_sdl2.h"
+#endif
 
 
 class colored_circle

@@ -41,6 +41,18 @@ Please checkout our guide for building from source [here](https://pawbyte.com/bu
 
 Currently, only the SDL2 module is completed, but more are underway, for those unfamiliar with linking dependencies this will help you get Game Pencil running on Windows, Mac, Linux and FreeBSD.
 
+### Building with CMake
+
+The editor can be built against SDL2 (the default) or SDL3. Each needs the matching SDL_image, SDL_mixer and SDL_ttf libraries. SDL3 must be 3.2.12 or newer.
+
+```
+cmake -S . -B build -DGPE_SDL_VERSION=3
+cmake --build build
+./build/gpe_editor
+```
+
+On macOS the SDL3 libraries can be installed with `brew install cmake sdl3 sdl3_image sdl3_mixer sdl3_ttf`.
+
 Documentation
 =============
 If you would like to see our documentation to this project, go [here](http://docs.pawbyte.com/)
