@@ -1,3 +1,5 @@
+# Added by x3ek (https://github.com/x3ek), 2026-12-23
+
 cmake_minimum_required(VERSION 3.16)
 project(GamePencilEngineEditor LANGUAGES C CXX)
 

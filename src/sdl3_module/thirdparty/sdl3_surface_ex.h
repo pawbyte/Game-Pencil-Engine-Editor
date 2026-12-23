@@ -27,6 +27,8 @@ SOFTWARE.
 -sdl3_surface_ex <https://www.pawbyte.com/sdl3_surface_ex>
 
 
+
+SDL3 port by x3ek (https://github.com/x3ek), 2026-12-23
 */
 
 #ifndef sdl_surface_ex_h

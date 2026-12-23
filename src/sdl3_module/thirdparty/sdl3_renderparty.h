@@ -27,6 +27,8 @@ SOFTWARE.
 -SDL3_RenderParty <https://www.pawbyte.com/sdl3_renderparty>
 
 
+
+SDL3 port by x3ek (https://github.com/x3ek), 2026-12-23
 */
 
 

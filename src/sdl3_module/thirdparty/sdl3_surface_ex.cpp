@@ -28,6 +28,8 @@ SOFTWARE.
 -Game Pencil Engine <https://www.pawbyte.com/sdl3_surface_ex>
 
 
+
+SDL3 port by x3ek (https://github.com/x3ek), 2026-12-23
 */
 
 #include <algorithm>

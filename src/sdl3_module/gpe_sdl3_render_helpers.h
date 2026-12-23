@@ -6,6 +6,8 @@ https://www.pawbyte.com/gamepencilengine
 
 SDL3's renderer takes floating point rectangles, and vertex colors run from 0 to 1.
 The engine works in integer pixels and 0-255 colors, so these helpers convert at the call site.
+
+SDL3 port by x3ek (https://github.com/x3ek), 2026-12-23
 */
 
 #ifndef gpe_sdl3_render_helpers_h
