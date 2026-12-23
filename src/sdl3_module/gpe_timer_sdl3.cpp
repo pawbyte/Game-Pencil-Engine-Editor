@@ -89,7 +89,7 @@ namespace gpe
         timer_frequency = (float)SDL_GetPerformanceFrequency();
         ticks_elapsed = 0;
         frames_passed_counter = 0;
-        vsync_is_on = true;
+        vsync_is_on = false; //The renderer is created without vsync
     }
 
     time_keeper_sdl3::~time_keeper_sdl3()

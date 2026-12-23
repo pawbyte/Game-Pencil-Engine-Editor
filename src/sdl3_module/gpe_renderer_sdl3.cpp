@@ -150,8 +150,6 @@ namespace gpe
         }
         renderTexture = SDL_CreateTexture(sdlRenderer, SDL_PIXELFORMAT_ARGB8888, SDL_TEXTUREACCESS_TARGET, newW, newH );
         SDL_SetRenderTarget(sdlRenderer, NULL );
-        SDL_RenderClear( sdlRenderer );
-        SDL_RenderPresent(sdlRenderer);
     }
 
     void renderer_system_sdl3::set_viewpoint( shape_rect * newViewPoint)

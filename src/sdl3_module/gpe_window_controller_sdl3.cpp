@@ -248,7 +248,6 @@ namespace gpe
                         gpe::error_log->report("Window resized with improper data");
                     }
                 }
-                window_base_renderer->update_renderer( minimized );
                 resized= true;
             break;
 
@@ -300,7 +299,6 @@ namespace gpe
                 {
                     //gpe::error_log->report("Window exposed!!!!");
                 }
-                window_base_renderer->update_renderer( minimized );
             break;
 
             case input_event_type::window_hidden_event:
@@ -325,7 +323,6 @@ namespace gpe
                     gpe::error_log->report("Window restored.");
                 }
                 resized = true;
-                window_base_renderer->update_renderer( minimized );
             break;
 
             case input_event_type::window_maximized_event:
