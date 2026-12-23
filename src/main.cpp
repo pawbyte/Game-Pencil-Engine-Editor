@@ -40,7 +40,11 @@ SDL 2.0.9 used for this version...
 */
 
 #include "gpe/gpe.h"
+#ifdef GPE_USE_SDL3
+#include "sdl3_module/gpe_sdl3.h"
+#else
 #include "sdl2_module/gpe_sdl2.h"
+#endif
 #include "game_state_credits_base.h"
 #include "game_state_load.h"
 #include "game_state_main_menu_base.h"
@@ -61,7 +65,11 @@ int main( int argc, char* args[] )
         return -2;
     }
 
+#ifdef GPE_USE_SDL3
+    if( gpe::init_sdl3_all_systems() == false )
+#else
     if( gpe::init_sdl2_all_systems() == false )
+#endif
     {
         gameFailed = -3;
     }
@@ -128,11 +136,19 @@ int main( int argc, char* args[] )
     gpe::quit_engine();
 
     //We now remove the independent audio engine
+#ifdef GPE_USE_SDL3
+    gpe::quit_sdl3_font_system();
+    gpe::quit_sdl3_mixer_audio_system();
+    gpe::quit_sdl3_render_package();
+    gpe::quit_sdl3_window_system();
+    gpe::quit_sdl3_main_system();
+#else
     gpe::quit_sdl2_font_system();
     gpe::quit_sdl2_mixer_audio_system();
     gpe::quit_sdl2_render_package();
     gpe::quit_sdl2_window_system();
     gpe::quit_sdl2_main_system();
+#endif
 
     gpe::error_log->report("Program Exited with Return Status 0...");
     gpe::quit_core_engine(); //Removes the  remaining pieces of the engine

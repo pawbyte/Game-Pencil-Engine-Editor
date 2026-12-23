@@ -34,6 +34,7 @@ SOFTWARE.
 #ifndef gpe_branch_h
 #define gpe_branch_h
 
+#include <cstdint>
 #include "gpe_common_includes.h"
 #include "gpe_globals.h"
 

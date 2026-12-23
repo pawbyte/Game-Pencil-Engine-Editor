@@ -34,6 +34,7 @@ SOFTWARE.
 #ifndef renderer_base_h
 #define renderer_base_h
 
+#include <cstdint>
 #include "gpe_module_version_info.h"
 #include "gpe_shapes.h"
 #include <string>
