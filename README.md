@@ -53,6 +53,8 @@ cmake --build build
 
 On macOS the SDL3 libraries can be installed with `brew install cmake sdl3 sdl3_image sdl3_mixer sdl3_ttf`.
 
+On Windows use MinGW-w64, as the code does not build with Visual Studio. Pass the SDL MinGW development packages in `CMAKE_PREFIX_PATH`, and copy their DLLs next to `gpe_editor.exe`.
+
 Documentation
 =============
 If you would like to see our documentation to this project, go [here](http://docs.pawbyte.com/)
